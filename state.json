@@ -510,11 +510,18 @@
    "layout": "3LDK ｜ 69.7m² ｜ 5階",
    "area": "",
    "url": "https://suumo.jp/chintai/jnc_000111405627/"
+  },
+  "suumo:jnc_000111567589": {
+   "name": "",
+   "rent": "13.7万円",
+   "layout": "2SLDK ｜ 73.09m² ｜ 6階",
+   "area": "",
+   "url": "https://suumo.jp/chintai/jnc_000111567589/"
   }
  },
  "meta": {
-  "last_run": 1796411269,
-  "last_run:suumo": 1796411269,
+  "last_run": 1796414449,
+  "last_run:suumo": 1796414449,
   "last_warn:suumo": 1792594854
  }
 }
