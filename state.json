@@ -500,7 +500,7 @@
   "suumo:jnc_000111405628": {
    "name": "",
    "rent": "14.3万円",
-   "layout": "2LDK ｜ 69.7m² ｜ 5階",
+   "layout": "3LDK ｜ 69.7m² ｜ 5階",
    "area": "",
    "url": "https://suumo.jp/chintai/jnc_000111405628/"
   },
@@ -538,11 +538,25 @@
    "layout": "2LDK ｜ 68.56m² ｜ 6階",
    "area": "",
    "url": "https://suumo.jp/chintai/jnc_000110541359/"
+  },
+  "suumo:jnc_000111522158": {
+   "name": "",
+   "rent": "11.8万円",
+   "layout": "1LDK ｜ 340.42m² ｜ 13階",
+   "area": "",
+   "url": "https://suumo.jp/chintai/jnc_000111522158/"
+  },
+  "suumo:jnc_000111746260": {
+   "name": "",
+   "rent": "14万円",
+   "layout": "2LDK ｜ 79.9m² ｜ 3階",
+   "area": "",
+   "url": "https://suumo.jp/chintai/jnc_000111746260/"
   }
  },
  "meta": {
-  "last_run": 1796976050,
-  "last_run:suumo": 1796976050,
+  "last_run": 1796979652,
+  "last_run:suumo": 1796979652,
   "last_warn:suumo": 1796490047
  }
 }
