@@ -549,7 +549,7 @@
   "suumo:jnc_000111746260": {
    "name": "",
    "rent": "14万円",
-   "layout": "3LDK ｜ 79.9m² ｜ 3階",
+   "layout": "2LDK ｜ 79.9m² ｜ 3階",
    "area": "",
    "url": "https://suumo.jp/chintai/jnc_000111746260/"
   },
@@ -597,8 +597,8 @@
   }
  },
  "meta": {
-  "last_run": 1797188448,
-  "last_run:suumo": 1797188448,
+  "last_run": 1797192048,
+  "last_run:suumo": 1797192048,
   "last_warn:suumo": 1796490047
  }
 }
