@@ -626,14 +626,14 @@
   "suumo:jnc_000111851515": {
    "name": "",
    "rent": "10.7万円",
-   "layout": "2LDK ｜ 65.68m² ｜ 1階",
+   "layout": "2SLDK ｜ 65.08m² ｜ 1-2階",
    "area": "",
    "url": "https://suumo.jp/chintai/jnc_000111851515/"
   }
  },
  "meta": {
-  "last_run": 1797494450,
-  "last_run:suumo": 1797494450,
+  "last_run": 1797498060,
+  "last_run:suumo": 1797498060,
   "last_warn:suumo": 1796490047
  }
 }
